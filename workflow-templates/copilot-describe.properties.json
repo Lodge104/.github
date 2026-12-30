@@ -1,0 +1,6 @@
+{
+    "name": "Copilot PR description",
+    "description": "Write draft pull request titles and descriptions with Copilot CLI on the Lodge104 Bedrock runner.",
+    "iconName": "octicon copilot",
+    "categories": ["Automation"]
+}
