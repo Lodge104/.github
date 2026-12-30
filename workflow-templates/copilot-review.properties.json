@@ -1,0 +1,6 @@
+{
+    "name": "Copilot PR review",
+    "description": "Review pull requests with Copilot CLI on the Lodge104 Bedrock runner.",
+    "iconName": "octicon copilot",
+    "categories": ["Automation"]
+}
